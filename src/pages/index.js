@@ -1,0 +1,6 @@
+export { About } from './About'
+export { Landing } from './Landing'
+export { Cocktail } from './Cocktail'
+export { Error } from './Error'
+export { NewsLetter } from './NewsLetter'
+export { HomeLayout } from './HomeLayout'
